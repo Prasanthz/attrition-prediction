@@ -1,0 +1,210 @@
+{
+  "best_model": "Logistic Regression",
+  "roc_auc": {
+    "Logistic Regression": 0.6885,
+    "Random Forest": 0.6365,
+    "Gradient Boosting": 0.6457
+  },
+  "num_cols": [
+    "Age",
+    "DailyRate",
+    "DistanceFromHome",
+    "Education",
+    "EnvironmentSatisfaction",
+    "HourlyRate",
+    "JobInvolvement",
+    "JobLevel",
+    "JobSatisfaction",
+    "MonthlyIncome",
+    "MonthlyRate",
+    "NumCompaniesWorked",
+    "PercentSalaryHike",
+    "PerformanceRating",
+    "RelationshipSatisfaction",
+    "StockOptionLevel",
+    "TotalWorkingYears",
+    "TrainingTimesLastYear",
+    "WorkLifeBalance",
+    "YearsAtCompany",
+    "YearsInCurrentRole",
+    "YearsSinceLastPromotion",
+    "YearsWithCurrManager"
+  ],
+  "cat_cols": [
+    "BusinessTravel",
+    "Department",
+    "EducationField",
+    "Gender",
+    "JobRole",
+    "MaritalStatus",
+    "OverTime"
+  ],
+  "num_defaults": {
+    "Age": 39.0,
+    "DailyRate": 805.5,
+    "DistanceFromHome": 16.0,
+    "Education": 3.0,
+    "EnvironmentSatisfaction": 2.0,
+    "HourlyRate": 67.0,
+    "JobInvolvement": 2.0,
+    "JobLevel": 3.0,
+    "JobSatisfaction": 3.0,
+    "MonthlyIncome": 10013.0,
+    "MonthlyRate": 14266.0,
+    "NumCompaniesWorked": 5.0,
+    "PercentSalaryHike": 18.0,
+    "PerformanceRating": 3.0,
+    "RelationshipSatisfaction": 3.0,
+    "StockOptionLevel": 1.0,
+    "TotalWorkingYears": 11.0,
+    "TrainingTimesLastYear": 3.0,
+    "WorkLifeBalance": 2.0,
+    "YearsAtCompany": 7.0,
+    "YearsInCurrentRole": 5.0,
+    "YearsSinceLastPromotion": 4.0,
+    "YearsWithCurrManager": 5.0
+  },
+  "num_ranges": {
+    "Age": [
+      18.0,
+      59.0
+    ],
+    "DailyRate": [
+      102.0,
+      1499.0
+    ],
+    "DistanceFromHome": [
+      1.0,
+      29.0
+    ],
+    "Education": [
+      1.0,
+      5.0
+    ],
+    "EnvironmentSatisfaction": [
+      1.0,
+      4.0
+    ],
+    "HourlyRate": [
+      30.0,
+      99.0
+    ],
+    "JobInvolvement": [
+      1.0,
+      4.0
+    ],
+    "JobLevel": [
+      1.0,
+      5.0
+    ],
+    "JobSatisfaction": [
+      1.0,
+      4.0
+    ],
+    "MonthlyIncome": [
+      1009.0,
+      19989.0
+    ],
+    "MonthlyRate": [
+      2000.0,
+      26997.0
+    ],
+    "NumCompaniesWorked": [
+      0.0,
+      9.0
+    ],
+    "PercentSalaryHike": [
+      11.0,
+      25.0
+    ],
+    "PerformanceRating": [
+      3.0,
+      4.0
+    ],
+    "RelationshipSatisfaction": [
+      1.0,
+      4.0
+    ],
+    "StockOptionLevel": [
+      0.0,
+      3.0
+    ],
+    "TotalWorkingYears": [
+      0.0,
+      32.0
+    ],
+    "TrainingTimesLastYear": [
+      0.0,
+      6.0
+    ],
+    "WorkLifeBalance": [
+      1.0,
+      4.0
+    ],
+    "YearsAtCompany": [
+      0.0,
+      27.0
+    ],
+    "YearsInCurrentRole": [
+      0.0,
+      20.0
+    ],
+    "YearsSinceLastPromotion": [
+      0.0,
+      15.0
+    ],
+    "YearsWithCurrManager": [
+      0.0,
+      17.0
+    ]
+  },
+  "cat_options": {
+    "BusinessTravel": [
+      "Non-Travel",
+      "Travel_Frequently",
+      "Travel_Rarely"
+    ],
+    "Department": [
+      "Human Resources",
+      "Research & Development",
+      "Sales"
+    ],
+    "EducationField": [
+      "Human Resources",
+      "Life Sciences",
+      "Marketing",
+      "Medical",
+      "Other",
+      "Technical Degree"
+    ],
+    "Gender": [
+      "Female",
+      "Male"
+    ],
+    "JobRole": [
+      "Human Resources",
+      "Laboratory Technician",
+      "Manager",
+      "Research Scientist",
+      "Sales Executive"
+    ],
+    "MaritalStatus": [
+      "Divorced",
+      "Married",
+      "Single"
+    ],
+    "OverTime": [
+      "No",
+      "Yes"
+    ]
+  },
+  "cat_defaults": {
+    "BusinessTravel": "Travel_Rarely",
+    "Department": "Research & Development",
+    "EducationField": "Technical Degree",
+    "Gender": "Male",
+    "JobRole": "Human Resources",
+    "MaritalStatus": "Married",
+    "OverTime": "No"
+  }
+}
